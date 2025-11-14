@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: UNLICENSED
 pragma solidity ^0.8.24;
 
-import './BaseRelayRecipient.sol';
 
-contract Greeter is BaseRelayRecipient {
+
+contract Greeter  {
 
    address public owner;
    string public greeting = "Hello ";
 
    constructor() {
-     owner = _msgSender();
+     owner = msg.sender;
    }
 
    function greetMe(string memory _name) public view returns (string memory) {

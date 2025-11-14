@@ -10,8 +10,8 @@ abstract contract BaseRelayRecipient{
    /*
     * Forwarder singleton we accept calls from
     */
-   //address internal trustedForwarder = 0xa4B5eE2906090ce2cDbf5dfff944db26f397037D;  //open-protestnet
-   address internal trustedForwarder = 0xEAA5420AF59305c5ecacCB38fcDe70198001d147; //mainnet
+   address internal trustedForwarder = 0xa4B5eE2906090ce2cDbf5dfff944db26f397037D;  //open-protestnet
+   //address internal trustedForwarder = 0xEAA5420AF59305c5ecacCB38fcDe70198001d147; //mainnet
    /**
     * return the sender of this call.
     * if the call came through our Relay Hub, return the original sender.
