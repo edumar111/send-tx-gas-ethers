@@ -40,7 +40,8 @@ async function main() {
 
   console.log(`Deploying ${contractAbi.contractName}...`);
 
-  const contract = await contractFactory.deploy();
+  //const contract = await contractFactory.deploy({type:0,nonce:65, gasPrice:0});
+  const contract = await contractFactory.deploy({type:0,gasPrice:0});
   const receipt = await contract.deploymentTransaction()?.wait();
 
   console.log("✅ Contract deployed!");
